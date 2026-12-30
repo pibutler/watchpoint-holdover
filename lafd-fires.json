@@ -1,1 +1,16 @@
-{"read":"2026-12-30T06:35:00-08:00","fires":[{"id":"20261209-1596","t":"2026-12-09T17:33:00-08:00","addr":"6330 W Day St","hood":"Tujunga","ac":0.25,"u":"https://lafd.org/alert/brush-fire-forward-progress-stopped-12092026-inc1596","approx":false,"lat":34.2516,"lon":-118.2696}]}
+{
+ "read": "2026-12-30T06:39:44-08:00",
+ "fires": [
+  {
+   "id": "20261209-1596",
+   "t": "2026-12-09T17:33:00-08:00",
+   "addr": "6330 W Day St",
+   "hood": "Tujunga",
+   "ac": 0.25,
+   "u": "https://lafd.org/alert/brush-fire-forward-progress-stopped-12092026-inc1596",
+   "approx": false,
+   "lat": 34.2516,
+   "lon": -118.2696
+  }
+ ]
+}

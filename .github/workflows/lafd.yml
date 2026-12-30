@@ -1,0 +1,21 @@
+name: Read LAFD alerts
+on:
+  schedule:
+    - cron: '17 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      pages: { description: Pages of alerts to read, default: '3' }
+permissions: { contents: write }
+concurrency: lafd
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q beautifulsoup4
+      - run: python read_lafd.py ${{ inputs.pages || '3' }}
+      - run: |
+          git config user.name "Watchpoint reader"
+          git config user.email "info@watchpointresearch.com"
+          git add lafd-fires.json && git commit -qm "LAFD list updated" && git pull -q --rebase && git push -q
